@@ -14,5 +14,4 @@ class Human {
 }
 let obj = new Human();
 console.log(obj.age);
-
 obj.walking();

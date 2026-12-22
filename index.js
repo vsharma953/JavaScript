@@ -38,6 +38,3 @@
 // marks = 4.44;
 // console.log(marks); // 4.44
 // console.log( typeof (marks)); // number
-
-
-
