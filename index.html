@@ -4,17 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-            p{
-                font-size: large;
-            }
-    </style>
+    
 </head>
 <body>
-    <p> Hello Jee kaise ho sare</p>
-
+    <div>
+        <p id="fpara"> this is my first
+            <span>
+                    text
+            </span>
+        </p>
+        <p>This is my second para</p>
+    </div>
     <script>
-       src="index.js"
+        
+        document.getElementById("fpara");
+
+        let element = document.querySelector('#fpara');
+        let fheading = document.createElement('h1');
+
+        fheading.textContent =" My Name is Vishal Sharma"
+        
+        let bodyTag =document.querySelector('body');
+        
+        bodyTag.append(fheading);
+
     </script>
 </body>
 </html>
