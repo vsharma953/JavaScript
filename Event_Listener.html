@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>title</title>
+  </head>
+  <body>
+    <div>
+        <p id="fpara">Hello Jee kaise hai</p>
+
+        <a id="fanchor" href="https://www.codehelp.in">Click me 
+        </a>
+    </div>
+
+    <script>
+        
+        function changeText(){
+            let fpara = document.getElementById('fpara');
+            fpara.textContent =" Vishal"
+        }
+        // add
+        let fpara = document.getElementById('fpara');
+        fpara.addEventListener('click',changeText);
+        // Remove 
+        //fpara.removeEventListener('click',changeText);
+
+
+        //Event Object trigger 
+        //  function changeText(event){
+        //     console.log(event);
+        //     let fpara = document.getElementById('fpara');
+        //     fpara.textContent =" Vishal"
+        // }
+        // let fpara = document.getElementById('fpara');
+        // fpara.addEventListener('click',changeText);
+        
+
+        //anchor tag default link
+        let anchorElement = document.getElementById('fanchor');
+        anchorElement.addEventListener('click',function(event){
+            event.preventDefault();
+            anchorElement.textContent ="click done bhai"
+        });
+
+
+    </script>
+  </body>
+</html>
